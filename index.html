@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fraud Detection System</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>🏦 Banking Fraud Detection System</h1>
+
+<form method="post" action="/predict">
+    <input type="number" name="amount" placeholder="Transaction Amount" required>
+    <input type="number" name="oldbalance" placeholder="Old Balance" required>
+    <input type="number" name="newbalance" placeholder="New Balance" required>
+    <button>Check Fraud</button>
+</form>
+
+{% if prediction %}
+    <h2>{{ prediction }}</h2>
+{% endif %}
+
+</body>
+</html>
